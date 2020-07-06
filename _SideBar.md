@@ -1,6 +1,7 @@
 # 目录
 
 * [前言](https://github.com/ZPYin/cloud_evaluation_GUI/wiki/前言)
+* [下载和运行](https://github.com/ZPYin/cloud_evaluation_GUI/wiki/下载和运行)
 * [界面介绍](https://github.com/ZPYin/cloud_evaluation_GUI/wiki/界面介绍)
 * [分析云层](https://github.com/ZPYin/cloud_evaluation_GUI/wiki/分析云层)
 * [反演气溶胶垂直分布](https://github.com/ZPYin/cloud_evaluation_GUI/wiki/反演气溶胶垂直分布)
